@@ -1,0 +1,59 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: #16171a;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+/* TITLE */
+h1 {
+  margin-bottom: 30px;
+  font-size: 32px;
+  color: #c0730f;
+}
+
+/* CONTAINER */
+.container {
+  width: 100%;
+  max-width: 700px;
+}
+
+/* CARD */
+.card {
+  background: white;
+  padding: 18px 20px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  transition: all 0.25s ease;
+  border-left: 4px solid #6366f1;
+}
+
+/* HOVER */
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* JOKE TEXT */
+.setup {
+  font-size: 15px;
+  color: #111827;
+  line-height: 1.5;
+}
+
+/* LOADER */
+#loader {
+  margin-top: 20px;
+  font-size: 16px;
+  color: #6b7280;
+}
